@@ -1,0 +1,17 @@
+# Historial local (cada usuario tiene el suyo)
+mfd_history.json
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Windows
+Thumbs.db
+desktop.ini
